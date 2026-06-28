@@ -15800,7 +15800,7 @@ function da(e) {
 
 function i2(e) {
     let {
-        basename: t = "/",
+        basename: t = "/new_prem5/",
         children: n = null,
         location: r,
         navigationType: s = Ur.Pop,
@@ -21998,7 +21998,7 @@ function bU({
         })
     })
 }
-const SU = "/assets/wedding-background-music-wdGCmJlJ.mp3";
+const SU = "./assets/audio/wedding-background-music-wdGCmJlJ.mp3";
 let dt = null,
     Fw = !1;
 
@@ -22054,9 +22054,9 @@ function CU(e) {
         seconds: 0
     }
 }
-const TU = "/assets/countdown-circle-B8nraeWE.png",
-    kU = "/assets/floral-palm-oMbtzjsE.png",
-    RU = "/assets/floral-hibiscus-B1-9kBJa.png";
+const TU = "./assets/images/countdown-circle-B8nraeWE.png",
+    kU = "./assets/images/floral-palm-oMbtzjsE.png",
+    RU = "./assets/images/floral-hibiscus-B1-9kBJa.png";
 
 function PU({
     targetDate: e
@@ -22203,9 +22203,9 @@ function PU({
         })
     })
 }
-const AU = "/assets/tile-frame-D846blIS.png",
-    NU = "/assets/leaf-divider-2ta_Hxwb.png",
-    OU = "/assets/palm-sunset-CceBPTP0.png";
+const AU = "./assets/images/tile-frame-D846blIS.png",
+    NU = "./assets/images/leaf-divider-2ta_Hxwb.png",
+    OU = "./assets/images/palm-sunset-CceBPTP0.png";
 
 function jU() {
     const {
@@ -22284,16 +22284,16 @@ function jU() {
         })
     })
 }
-const IU = "/assets/frame-flower-Ctsj5yR9.png",
-    DU = "/assets/frame-shell-DEYUksM1.png",
-    MU = "/assets/shell-divider-Cyw34_TD.png",
-    LU = "/assets/flower-divider-DGAMSPq1.png",
-    $U = "/assets/palm-divider-CdWI1aDG.png",
-    FU = "/assets/travel-palm-stamp-BOzB_Q2y.png",
-    VU = "/assets/travel-suitcase-C94dQQHM.png",
-    UU = "/assets/travel-save-date-tag-BKE0esTT.png",
-    BU = "/assets/travel-passport-B0uLw_AB.png",
-    zU = "/assets/travel-postcard-CmVvA7q5.png";
+const IU = "./assets/images/frame-flower-Ctsj5yR9.png",
+    DU = "./assets/images/frame-shell-DEYUksM1.png",
+    MU = "./assets/images/shell-divider-Cyw34_TD.png",
+    LU = "./assets/images/flower-divider-DGAMSPq1.png",
+    $U = "./assets/images/palm-divider-CdWI1aDG.png",
+    FU = "./assets/images/travel-palm-stamp-BOzB_Q2y.png",
+    VU = "./assets/images/travel-suitcase-C94dQQHM.png",
+    UU = "./assets/images/travel-save-date-tag-BKE0esTT.png",
+    BU = "./assets/images/travel-passport-B0uLw_AB.png",
+    zU = "./assets/images/travel-postcard-CmVvA7q5.png";
 
 function WU() {
     const {
@@ -30553,7 +30553,7 @@ function Y3() {
         }
     })
 }
-const Q3 = "/assets/rsvp-confirmation-DYbKwzwP.webm";
+const Q3 = "./assets/videos/rsvp-confirmation-DYbKwzwP.webm";
 var Ff = 0;
 
 function sv() {
@@ -32761,12 +32761,12 @@ function l6({
         })
     })
 }
-const c6 = "/assets/rsvp-waves-video-KHSElMhZ.mp4",
-    xx = "/assets/rsvp-waves-poster-ZJpvx8lA.jpg",
-    u6 = "/assets/rsvp-frame-CZVsIM0M.png",
-    d6 = "/assets/rsvp-coconut-papaya-Do99ynqb.png",
-    f6 = "/assets/rsvp-palm-surfboard-CialOSPf.png",
-    h6 = "/assets/rsvp-coral-shell-DioIIa27.png",
+const c6 = "./assets/videos/rsvp-waves-video-KHSElMhZ.mp4",
+    xx = "./assets/images/rsvp-waves-poster-ZJpvx8lA.jpg",
+    u6 = "./assets/images/rsvp-frame-CZVsIM0M.png",
+    d6 = "./assets/images/rsvp-coconut-papaya-Do99ynqb.png",
+    f6 = "./assets/images/rsvp-palm-surfboard-CialOSPf.png",
+    h6 = "./assets/images/rsvp-coral-shell-DioIIa27.png",
     wc = {
         couple_name_1: "Olivia",
         couple_name_2: "Ethan",
@@ -33171,7 +33171,7 @@ var y6 = uk;
 const w6 = y6,
     x6 = fk,
     b6 = hk,
-    S6 = "/assets/faq-frame-lPCPDQSp.png",
+    S6 = "./assets/images/faq-frame-lPCPDQSp.png",
     _6 = [1, 2, 3, 4];
 
 function E6() {
@@ -33251,9 +33251,9 @@ function E6() {
         })
     })
 }
-const C6 = "/assets/footer-frame-CyxFgI9R.png",
-    T6 = "/assets/footer-monogram-D3nIU_oQ.png",
-    k6 = "/assets/footer-starfish-BAO3j0pr.png";
+const C6 = "./assets/images/footer-frame-CyxFgI9R.png",
+    T6 = "./assets/images/footer-monogram-D3nIU_oQ.png",
+    k6 = "./assets/images/footer-starfish-BAO3j0pr.png";
 
 function R6({
     name1: e,
@@ -33329,8 +33329,8 @@ function R6({
         })
     })
 }
-const P6 = "/assets/intro-video-new-CfyO-tNs.mp4",
-    bx = "/assets/intro-poster-new-BAjDBiE3.jpg",
+const P6 = "./assets/videos/intro-video-new-CfyO-tNs.mp4",
+    bx = "./assets/images/intro-poster-new-BAjDBiE3.jpg",
     A6 = ({
         onEnter: e,
         onStartMusic: t
